@@ -1,4 +1,4 @@
-{"version":1,"updatedAt":1796164942446,"entries":[
+{"version":1,"updatedAt":1796164956633,"entries":[
 {"id":"rmx4m1ffxghtg","name":"Mészáros Levente","city":"Hong Kong","day":1,"done":true,"sec":270,"lat":22.3193,"lon":114.1694,"at":1796124310125},
 {"id":"rmx4m2bhbfc09","name":"Lili Elimbi","city":"Budapest","day":1,"done":true,"sec":332,"lat":47.4979,"lon":19.0402,"at":1796124351646},
 {"id":"rmx4m2tduh5jt","name":"Anna Kökéndy","city":"Copenhagen","day":1,"done":true,"sec":350,"lat":55.6761,"lon":12.5683,"at":1796124374850},
@@ -43,5 +43,6 @@
 {"id":"rmx5983bfj9t4","name":"Johannes Emler","city":"Vienna","day":1,"done":true,"sec":353,"lat":48.2082,"lon":16.3738,"at":1796163252171},
 {"id":"rmx59abhlecu3","name":"Zoltán Allacher","city":"Madrid","day":1,"done":true,"sec":226,"lat":40.4168,"lon":-3.7038,"at":1796163356073},
 {"id":"rmx5a2cnam0q4","name":"Wilker Martins","city":"Lisbon","day":1,"done":true,"sec":339,"lat":38.7223,"lon":-9.1393,"at":1796164663942},
-{"id":"rmx5a8bjijg4r","name":"Max Mustermann","city":"Berlin","day":2,"done":true,"sec":480,"lat":52.52,"lon":13.405,"at":1796164942445}
+{"id":"rmx5a8bjijg4r","name":"Max Mustermann","city":"Berlin","day":2,"done":true,"sec":480,"lat":52.52,"lon":13.405,"at":1796164942445},
+{"id":"rmx5a8mhlxzrr","name":"Max Mustermann","city":"Berlin","day":1,"done":true,"sec":180,"lat":52.52,"lon":13.405,"at":1796164956633}
 ]}
