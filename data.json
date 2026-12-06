@@ -1,4 +1,4 @@
-{"version":1,"updatedAt":1796594398768,"entries":[
+{"version":1,"updatedAt":1796594422806,"entries":[
 {"id":"rmx4m1ffxghtg","name":"Levente Mészáros","city":"Hong Kong","day":1,"done":true,"sec":270,"lat":22.3193,"lon":114.1694,"at":1796124310125},
 {"id":"rmx4m2bhbfc09","name":"Lili Elimbi","city":"Budapest","day":1,"done":true,"sec":332,"lat":47.4979,"lon":19.0402,"at":1796124351646},
 {"id":"rmx4m2tduh5jt","name":"Anna Kökéndy","city":"Copenhagen","day":1,"done":true,"sec":350,"lat":55.6761,"lon":12.5683,"at":1796124374850},
@@ -231,5 +231,6 @@
 {"id":"rmxcdvlxmxtaf","name":"Áron Beke","city":"Prague","day":6,"done":true,"sec":2093,"lat":50.0755,"lon":14.4378,"at":1796594331081},
 {"id":"rmxcdw009ti4c","name":"Máté Kovács-Toperczer","city":"Rome","day":6,"done":true,"sec":1535,"lat":41.9028,"lon":12.4964,"at":1796594382274},
 {"id":"rmxcdwj2fimp8","name":"Wilker Martins","city":"Lisbon","day":6,"done":true,"sec":1992,"lat":38.7223,"lon":-9.1393,"at":1796594374022},
-{"id":"rmxcdx25se3b6","name":"Attila Róka","city":"Budapest","day":6,"done":true,"sec":2692,"lat":47.4979,"lon":19.0402,"at":1796594398767}
+{"id":"rmxcdx25se3b6","name":"Attila Róka","city":"Budapest","day":6,"done":true,"sec":2692,"lat":47.4979,"lon":19.0402,"at":1796594398767},
+{"id":"rmxcdxkpii5ba","name":"Paul Fejérdy","city":"Budapest","day":6,"done":true,"sec":1796,"lat":47.4979,"lon":19.0402,"at":1796594422805}
 ]}
