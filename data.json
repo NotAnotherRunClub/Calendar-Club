@@ -1,4 +1,4 @@
-{"version":1,"updatedAt":1796936502632,"entries":[
+{"version":1,"updatedAt":1796936519177,"entries":[
 {"id":"rmx4m1ffxghtg","name":"Levente Mészáros","city":"Hong Kong","day":1,"done":true,"sec":270,"lat":22.3193,"lon":114.1694,"at":1796124310125},
 {"id":"rmx4m2bhbfc09","name":"Lili Elimbi","city":"Budapest","day":1,"done":true,"sec":332,"lat":47.4979,"lon":19.0402,"at":1796124351646},
 {"id":"rmx4m2tduh5jt","name":"Anna Kökéndy","city":"Copenhagen","day":1,"done":true,"sec":350,"lat":55.6761,"lon":12.5683,"at":1796124374850},
@@ -328,5 +328,6 @@
 {"id":"rmxi1gf6cfb91","name":"Botond Rádics","city":"Budapest","day":6,"done":true,"sec":1542,"lat":47.4979,"lon":19.0402,"at":1796936264147},
 {"id":"rmxi1kv5apcip","name":"Botond Rádics","city":"Budapest","day":7,"done":true,"sec":2356,"lat":47.4979,"lon":19.0402,"at":1796936471469},
 {"id":"rmxi1l7dcstcg","name":"Botond Rádics","city":"Budapest","day":8,"done":true,"sec":2567,"lat":47.4979,"lon":19.0402,"at":1796936487311},
-{"id":"rmxi1lj6vuyub","name":"Botond Rádics","city":"Budapest","day":9,"done":true,"sec":2493,"lat":47.4979,"lon":19.0402,"at":1796936502630}
+{"id":"rmxi1lj6vuyub","name":"Botond Rádics","city":"Budapest","day":9,"done":true,"sec":2493,"lat":47.4979,"lon":19.0402,"at":1796936502630},
+{"id":"rmxi1lvyhcv7d","name":"Botond Rádics","city":"Budapest","day":10,"done":true,"sec":3227,"lat":47.4979,"lon":19.0402,"at":1796936519175}
 ]}
