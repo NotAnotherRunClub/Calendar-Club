@@ -1,4 +1,4 @@
-{"version":1,"updatedAt":1797026559224,"entries":[
+{"version":1,"updatedAt":1797026573671,"entries":[
 {"id":"rmx4m1ffxghtg","name":"Levente Mészáros","city":"Hong Kong","day":1,"done":true,"sec":270,"lat":22.3193,"lon":114.1694,"at":1796124310125},
 {"id":"rmx4m2bhbfc09","name":"Lili Elimbi","city":"Budapest","day":1,"done":true,"sec":332,"lat":47.4979,"lon":19.0402,"at":1796124351646},
 {"id":"rmx4m2tduh5jt","name":"Anna Kökéndy","city":"Copenhagen","day":1,"done":true,"sec":350,"lat":55.6761,"lon":12.5683,"at":1796124374850},
@@ -357,5 +357,6 @@
 {"id":"rmxjj5yqtbh32","name":"Zsombor Juhász","city":"Budapest","day":11,"done":true,"sec":3499,"lat":47.4979,"lon":19.0402,"at":1797026475556},
 {"id":"rmxjj6dlbpa0k","name":"Tibor Baranyi","city":"Budapest","day":11,"done":true,"sec":3720,"lat":47.4979,"lon":19.0402,"at":1797026494796},
 {"id":"rmxjj6zp3u9lm","name":"Máté Kovács-Toperczer","city":"Budapest","day":11,"done":true,"sec":2830,"lat":47.4979,"lon":19.0402,"at":1797026523446},
-{"id":"rmxjj7raw40yf","name":"Iván Kárpáty","city":"Amsterdam","day":11,"done":true,"sec":7129,"lat":52.3676,"lon":4.9041,"at":1797026559223}
+{"id":"rmxjj7raw40yf","name":"Iván Kárpáty","city":"Amsterdam","day":11,"done":true,"sec":7129,"lat":52.3676,"lon":4.9041,"at":1797026559223},
+{"id":"rmxjj82g7p216","name":"Benedek Dian","city":"Budapest","day":11,"done":true,"sec":4020,"lat":47.4979,"lon":19.0402,"at":1797026573670}
 ]}
